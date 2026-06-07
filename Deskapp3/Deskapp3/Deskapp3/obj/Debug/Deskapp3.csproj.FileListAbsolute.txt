@@ -1,0 +1,7 @@
+D:\2026_school\I. semester\Jager\Asztali2\Deskapp3\Deskapp3\Deskapp3\bin\Debug\Deskapp3.exe.config
+D:\2026_school\I. semester\Jager\Asztali2\Deskapp3\Deskapp3\Deskapp3\bin\Debug\Deskapp3.exe
+D:\2026_school\I. semester\Jager\Asztali2\Deskapp3\Deskapp3\Deskapp3\bin\Debug\Deskapp3.pdb
+D:\2026_school\I. semester\Jager\Asztali2\Deskapp3\Deskapp3\Deskapp3\obj\Debug\Deskapp3.csproj.AssemblyReference.cache
+D:\2026_school\I. semester\Jager\Asztali2\Deskapp3\Deskapp3\Deskapp3\obj\Debug\Deskapp3.csproj.CoreCompileInputs.cache
+D:\2026_school\I. semester\Jager\Asztali2\Deskapp3\Deskapp3\Deskapp3\obj\Debug\Deskapp3.exe
+D:\2026_school\I. semester\Jager\Asztali2\Deskapp3\Deskapp3\Deskapp3\obj\Debug\Deskapp3.pdb

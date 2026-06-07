@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2026_school\\I. semester\\Asztali2\\Deskapp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59E4029F-F14F-488C-85C4-94F0273A3724}|Deskapp1\\Deskapp1.csproj|d:\\2026_school\\i. semester\\asztali2\\deskapp1\\deskapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59E4029F-F14F-488C-85C4-94F0273A3724}|Deskapp1\\Deskapp1.csproj|solutionrelative:deskapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\2026_school\\I. semester\\Asztali2\\Deskapp1\\Deskapp1\\Program.cs",
+              "RelativeDocumentMoniker": "Deskapp1\\Program.cs",
+              "ToolTip": "D:\\2026_school\\I. semester\\Asztali2\\Deskapp1\\Deskapp1\\Program.cs",
+              "RelativeToolTip": "Deskapp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T01:50:12.197Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
